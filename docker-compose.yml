@@ -32,7 +32,7 @@ services:
     security_opt:
       - no-new-privileges:true
       - apparmor:unconfined
-    image: ghcr.io/nicotsx/zerobyte:v0.41
+    image: ghcr.io/nicotsx/zerobyte:v0.43
     hostname: zerobyte
     networks: ['main']
     restart: unless-stopped
